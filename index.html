@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adriyan Roy — AI/ML Engineer &amp; Actor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" src="https://unpkg.com/@splinetool/viewer@1.12.77/build/spline-viewer.js"></script>
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#" class="nav-logo">ar / portfolio</a>
+  <ul class="nav-links">
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+  </ul>
+  <a href="mailto:adr.debroy@gmail.com" class="nav-cta">say hello</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div id="hero-bg"></div>
+  <spline-viewer url="https://prod.spline.design/4bIrjCf2E0F2PJ9g/scene.splinecode" id="spline-bg"></spline-viewer>
+
+  <div class="hero-inner">
+    <div class="hero-eyebrow">New Delhi, India · B.Tech CSE (AIML) · SRM University</div>
+    <h1 class="hero-name">Adriyan<br><em>Roy</em></h1>
+    <p class="hero-tagline">Engineer by logic &nbsp;·&nbsp; Actor by instinct</p>
+    <div class="hero-divider"></div>
+    <div class="hero-pills">
+      <span class="pill">AI / ML Engineer</span>
+      <span class="pill">Multi-Agent Systems</span>
+      <span class="pill">Full-Stack Dev</span>
+      <span class="pill">Freelance Consultant</span>
+      <span class="pill">Theatre &amp; Screen</span>
+    </div>
+    <div class="hero-links">
+      <a href="https://github.com/adriyanroy" target="_blank">github ↗</a>
+      <a href="https://linkedin.com/in/adriyanroy" target="_blank">linkedin ↗</a>
+      <a href="mailto:adr.debroy@gmail.com">adr.debroy@gmail.com</a>
+    </div>
+  </div>
+
+  <div class="scroll-hint">
+    <span>scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section>
+  <div id="experience">
+    <p class="section-label reveal">01 &nbsp; Experience</p>
+    <h2 class="section-title reveal">Where I've <em>shipped</em></h2>
+
+    <div class="exp-card reveal">
+      <div class="exp-meta">
+        <div class="exp-company">Quanticore AI</div>
+        <div class="exp-duration">Jan 2024 — Present</div>
+      </div>
+      <div class="exp-body">
+        <div class="exp-role">Freelance AI/ML Consultant</div>
+        <ul class="exp-highlights">
+          <li>Led end-to-end delivery of 7+ full-stack and analytics projects for B2B/B2C clients — NLQ systems, analytics dashboards, and scheduled reporting workflows.</li>
+          <li>Generated INR 5L+ in revenue; directed a 5-member cross-functional team, owning project timelines, code reviews, and client SLAs.</li>
+          <li>Engineered custom data pipelines enabling clients to monitor product adoption, user behaviour, and performance metrics in real time.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="projects-inner">
+    <p class="section-label reveal">02 &nbsp; Projects</p>
+    <h2 class="section-title reveal">Things I've <em>built</em></h2>
+
+    <div class="projects-grid">
+
+      <div class="proj-card large reveal" onmousemove="cardGlow(event,this)">
+        <div class="proj-tag">Featured · Multi-Agent</div>
+        <div class="proj-title">StartupGPT</div>
+        <div class="proj-summary">Generates comprehensive reports for startup ideas — covering legal, economic, and business structure analyses. Built on a multi-agent architecture where each agent independently processes user input to produce specialised analysis: legal feasibility, market sizing, funding landscape, and business model viability — compiled into a unified report. Chat interface lets users ask follow-up questions on their report in real time.</div>
+        <div class="proj-stack">
+          <span class="stack-tag">Python</span>
+          <span class="stack-tag">LangChain</span>
+          <span class="stack-tag">LangGraph</span>
+          <span class="stack-tag">FastAPI</span>
+          <span class="stack-tag">React</span>
+          <span class="stack-tag">RAG</span>
+        </div>
+        <div class="proj-links">
+          <a href="https://startuppgpt.vercel.app" target="_blank" class="proj-link">
+            <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10L10 2M10 2H5M10 2V7"/></svg>
+            live demo
+          </a>
+        </div>
+      </div>
+
+      <div class="proj-card medium reveal" onmousemove="cardGlow(event,this)">
+        <div class="proj-tag">Client · NLQ</div>
+        <div class="proj-title">NLQ Analytics System</div>
+        <div class="proj-summary">Natural Language Query system for a B2B SaaS client managing large-scale product data. Users query their data warehouse in plain English — fine-tuned LLM translates intent into optimised SQL, executes queries, and renders interactive dashboards. Reduced time-to-insight from hours to seconds. Auto-generates and emails PDF summaries on a defined cadence.</div>
+        <div class="proj-stack">
+          <span class="stack-tag">FastAPI</span>
+          <span class="stack-tag">LangChain</span>
+          <span class="stack-tag">RAG</span>
+          <span class="stack-tag">MySQL</span>
+          <span class="stack-tag">Docker</span>
+          <span class="stack-tag">AWS</span>
+        </div>
+      </div>
+
+      <div class="proj-card half reveal" onmousemove="cardGlow(event,this)">
+        <div class="proj-tag">Open Source · Backend</div>
+        <div class="proj-title">AgentLoopEngine</div>
+        <div class="proj-summary">Minimal async workflow engine featuring async nodes, simple branching, and looping. Developer-clarity focused — each node operates on shared Pydantic-typed state, composing complex multi-step AI pipelines without a heavy framework. FastAPI powers REST endpoints for triggering and monitoring workflows.</div>
+        <div class="proj-stack">
+          <span class="stack-tag">Python</span>
+          <span class="stack-tag">FastAPI</span>
+          <span class="stack-tag">Pydantic</span>
+          <span class="stack-tag">AsyncIO</span>
+          <span class="stack-tag">LangGraph</span>
+        </div>
+        <div class="proj-links">
+          <a href="https://github.com/adriyanroy/AgentLoopEngine" target="_blank" class="proj-link">
+            <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10L10 2M10 2H5M10 2V7"/></svg>
+            github
+          </a>
+        </div>
+      </div>
+
+      <div class="proj-card half reveal" onmousemove="cardGlow(event,this)">
+        <div class="proj-tag">Research · Computer Vision</div>
+        <div class="proj-title">Eco Sense AI</div>
+        <div class="proj-summary">AI-powered web app to classify waste as recyclable or non-recyclable — 90%+ model accuracy. Reduced image processing time 40% via base64 encoding and Axios integration. 60% increase in mobile accessibility through responsive UI. Recognised as IEEE Research Paper at the 15th International Conference for Sustainability Waste Management.</div>
+        <div class="proj-stack">
+          <span class="stack-tag">React</span>
+          <span class="stack-tag">TensorFlow.js</span>
+          <span class="stack-tag">Tailwind CSS</span>
+          <span class="stack-tag">Axios</span>
+        </div>
+        <div class="proj-links">
+          <a href="https://github.com/adriyanroy/ecosense-ai" target="_blank" class="proj-link">
+            <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10L10 2M10 2H5M10 2V7"/></svg>
+            github
+          </a>
+        </div>
+      </div>
+
+      <div class="proj-card full reveal" onmousemove="cardGlow(event,this)" style="padding: 32px 36px;">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;">
+          <div>
+            <div class="proj-tag">Database · Systems</div>
+            <div class="proj-title" style="font-size:22px;">E-Commerce DBMS</div>
+            <div class="proj-summary" style="margin-bottom:16px;">Relational database with 10+ normalised tables managing users, products, orders, and logistics. Improved query efficiency 15–20% through schema optimisation and indexing. Enables analysis of 200+ sample customer interactions.</div>
+            <div class="proj-links">
+              <a href="https://github.com/adriyanroy/ecommerce-dbms" target="_blank" class="proj-link">
+                <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10L10 2M10 2H5M10 2V7"/></svg>
+                github
+              </a>
+            </div>
+          </div>
+          <div class="proj-stack" style="align-content:flex-start;">
+            <span class="stack-tag">MySQL</span>
+            <span class="stack-tag">Database Design</span>
+            <span class="stack-tag">SQL Optimisation</span>
+            <span class="stack-tag">Normalisation</span>
+            <span class="stack-tag">Indexing</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section>
+  <div id="skills">
+    <p class="section-label reveal">03 &nbsp; Skills</p>
+    <h2 class="section-title reveal">What I <em>work with</em></h2>
+
+    <div class="skills-grid reveal">
+      <div class="skill-group">
+        <div class="skill-group-label">Programming</div>
+        <div class="skill-items">
+          <div class="skill-item">Python</div>
+          <div class="skill-item">SQL</div>
+          <div class="skill-item">JavaScript</div>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-label">ML &amp; AI</div>
+        <div class="skill-items">
+          <div class="skill-item">PyTorch</div>
+          <div class="skill-item">TensorFlow</div>
+          <div class="skill-item">HuggingFace Transformers</div>
+          <div class="skill-item">LangChain / LangGraph</div>
+          <div class="skill-item">RAG</div>
+          <div class="skill-item">NLP · Computer Vision</div>
+          <div class="skill-item">Time-Series Modelling</div>
+          <div class="skill-item">Prompt Engineering</div>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-label">Frameworks &amp; Infra</div>
+        <div class="skill-items">
+          <div class="skill-item">FastAPI · Flask</div>
+          <div class="skill-item">React</div>
+          <div class="skill-item">Docker</div>
+          <div class="skill-item">AWS</div>
+          <div class="skill-item">MLOps</div>
+          <div class="skill-item">MySQL · MongoDB</div>
+          <div class="skill-item">Git</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="edu-inner">
+    <p class="section-label reveal">04 &nbsp; Education &amp; Certifications</p>
+    <h2 class="section-title reveal">How I <em>learned</em></h2>
+
+    <div class="edu-grid">
+      <div>
+        <div class="edu-block-title">Education</div>
+        <div class="edu-card reveal">
+          <div class="edu-degree">B.Tech CSE (AIML)</div>
+          <div class="edu-inst">SRM University</div>
+          <div class="edu-meta">Sep 2022 — Present &nbsp;·&nbsp; CGPA: 7.84</div>
+        </div>
+        <div class="edu-card reveal">
+          <div class="edu-degree">CBSE XII</div>
+          <div class="edu-inst">Mount Carmel School</div>
+          <div class="edu-meta">Apr 2021 — Mar 2022 &nbsp;·&nbsp; 87% (435/500)</div>
+          <div class="edu-meta" style="margin-top:4px;">Chemistry · Mathematics · Informatics Practices</div>
+        </div>
+      </div>
+
+      <div>
+        <div class="edu-block-title">Certifications</div>
+        <div class="cert-card reveal">
+          <div class="cert-title">Oracle Cloud Infrastructure 2024 Certified Foundations Associate</div>
+          <div class="cert-meta"><span class="cert-issuer">Oracle</span> &nbsp;·&nbsp; January 2025</div>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-title">Fortinet Certified Associate in Cybersecurity</div>
+          <div class="cert-meta"><span class="cert-issuer">Fortinet</span> &nbsp;·&nbsp; May 2025</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<div class="contact-section">
+  <div id="contact">
+    <p class="section-label reveal" style="justify-content:center;">05 &nbsp; Contact</p>
+    <h2 class="section-title reveal">Let's <em>talk</em></h2>
+    <p class="contact-desc reveal">Whether it's a project, a collaboration, a role, or just a conversation — I'm open to it.</p>
+    <div class="contact-links reveal">
+      <a href="mailto:adr.debroy@gmail.com" class="contact-btn primary">send an email</a>
+      <a href="https://linkedin.com/in/adriyanroy" target="_blank" class="contact-btn">linkedin</a>
+      <a href="https://github.com/adriyanroy" target="_blank" class="contact-btn">github</a>
+    </div>
+    <div class="contact-details reveal">
+      <div class="contact-detail">
+        <span>Email</span>
+        <a href="mailto:adr.debroy@gmail.com">adr.debroy@gmail.com</a>
+      </div>
+      <div class="contact-detail">
+        <span>Phone</span>
+        <span>+91 82875 17425</span>
+      </div>
+      <div class="contact-detail">
+        <span>Location</span>
+        <span>New Delhi, India</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-left">© 2024 Adriyan Roy. All rights reserved.</div>
+  <div class="footer-right">Engineer by logic · Actor by instinct</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
